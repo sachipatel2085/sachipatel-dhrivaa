@@ -175,8 +175,8 @@ export const productsData: ProductItem[] = [
         answer: 'Yes. Product specifications are established based on the buyer\'s contractual mandate. We negotiate with verified mills to secure lots matching your required protein, moisture, and silica thresholds, confirmed by accredited pre-shipment testing.'
       },
       {
-        question: 'What transit times can Middle Eastern feed mills expect from Gujarat?',
-        answer: 'Gujarat seaports (Mundra and Kandla) offer the shortest maritime sailing routes between India and the Arabian Gulf. Typical direct ocean transit to Jebel Ali (UAE) is approximately 3 to 5 days, and 5 to 8 days to Dammam (Saudi Arabia) or Sohar (Oman).'
+        question: 'What transit times can international feed mills expect from Gujarat?',
+        answer: 'Gujarat seaports (Mundra and Kandla) provide direct container connectivity to global markets. Typical ocean transit is approximately 3 to 5 days to Jebel Ali (UAE), 7 to 17 days to Southeast Asia and China, and 18 to 28 days to the Netherlands, UK, and US.'
       },
       {
         question: 'How is batch quality verified before container loading?',
@@ -189,7 +189,7 @@ export const productsData: ProductItem[] = [
     ],
     seo: {
       title: 'Rapeseed Meal Sourcing & Procurement India | DHRIVAA',
-      description: 'Source high-protein Indian Rapeseed Meal (De-oiled Brassica napus cake) directly from Gujarat. Dedicated procurement partner for animal feed mills in UAE, Saudi Arabia, and the Middle East.',
+      description: 'Source high-protein Indian Rapeseed Meal (De-oiled Brassica napus cake) directly from Gujarat. Dedicated procurement partner for animal feed mills across UAE, US, UK, Europe, China, and Southeast Asia.',
       keywords: ['Rapeseed Meal Supplier India', 'Indian Rapeseed Meal Exporter', 'Rapeseed Meal UAE Feed Mills', 'De-oiled Rapeseed Cake Sourcing Gujarat', 'Animal Feed Protein India']
     }
   },
@@ -466,8 +466,8 @@ export const productsData: ProductItem[] = [
     ],
     seo: {
       title: 'Castor Oil Sourcing & Bulk Procurement India | DHRIVAA',
-      description: 'Source industrial and First Special Grade (FSG) Castor Oil from Gujarat, India. Dedicated procurement partner for buyers in UAE, Saudi Arabia, and international chemical markets.',
-      keywords: ['Castor Oil Supplier India', 'Bulk Castor Oil Supplier UAE', 'Castor Oil Sourcing India', 'First Special Grade Castor Oil Exporters', 'Industrial Castor Oil Middle East']
+      description: 'Source industrial and First Special Grade (FSG) Castor Oil from Gujarat, India. Dedicated procurement partner for buyers in UAE, US, UK, Netherlands, China, and Southeast Asia.',
+      keywords: ['Castor Oil Supplier India', 'Bulk Castor Oil Supplier UAE', 'Castor Oil Sourcing India', 'First Special Grade Castor Oil Exporters', 'Industrial Castor Oil Exporter']
     }
   }
 ];

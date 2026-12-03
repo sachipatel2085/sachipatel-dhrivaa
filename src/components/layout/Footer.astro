@@ -125,17 +125,31 @@ const currentYear = new Date().getFullYear();
         <div class="space-y-3 text-sm text-slate-400">
           <div class="flex items-start gap-3">
             <MapPin className="w-4 h-4 text-teal flex-shrink-0 mt-1" />
-            <div class="space-y-1">
-              <p class="text-slate-200 font-medium text-xs leading-relaxed">{companyData.address}</p>
-              <a
-                href={companyData.mapUrl}
-                target="_blank"
-                rel="noopener noreferrer"
-                class="inline-flex items-center gap-1 text-[11px] text-teal hover:text-gold transition-colors"
-              >
-                <span>View on Google Maps</span>
-                <ArrowUpRight className="w-3 h-3" />
-              </a>
+            <div class="space-y-2.5">
+              <div class="space-y-1">
+                <p class="text-slate-200 font-medium text-xs leading-relaxed">{companyData.address}</p>
+                <a
+                  href={companyData.mapUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="inline-flex items-center gap-1 text-[11px] text-teal hover:text-gold transition-colors"
+                >
+                  <span>View on Google Maps</span>
+                  <ArrowUpRight className="w-3 h-3" />
+                </a>
+              </div>
+              <div class="space-y-1 pt-2 border-t border-navy-850">
+                <p class="text-slate-200 font-medium text-xs leading-relaxed">{companyData.secondaryAddress}</p>
+                <a
+                  href={companyData.secondaryMapUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="inline-flex items-center gap-1 text-[11px] text-teal hover:text-gold transition-colors"
+                >
+                  <span>View on Google Maps</span>
+                  <ArrowUpRight className="w-3 h-3" />
+                </a>
+              </div>
             </div>
           </div>
 
@@ -159,7 +173,7 @@ const currentYear = new Date().getFullYear();
             Key Target Corridors
           </span>
           <p class="text-xs text-slate-400 leading-relaxed">
-            UAE &bull; Saudi Arabia &bull; Oman &bull; Qatar &bull; Bahrain &bull; Kuwait &bull; Australia &bull; US &bull; UK
+            UAE &bull; US &bull; UK &bull; China &bull; Vietnam &bull; Netherlands &bull; Indonesia &bull; Thailand &bull; Malaysia &bull; Philippines
           </p>
         </div>
       </div>

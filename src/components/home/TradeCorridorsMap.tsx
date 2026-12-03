@@ -28,9 +28,9 @@ export default function TradeCorridorsMap() {
 
   const activeDest: TradeDestination = TARGET_DESTINATIONS[activeIndex];
   
-  // Permanent Gulf Focus geometry and scale factor
-  const sf = 0.28;
-  const currentViewBox = "548 150 188 116";
+  // Global Maritime Corridors viewBox & scale factor
+  const sf = 0.72;
+  const currentViewBox = "175 65 690 275";
 
   return (
     <div 

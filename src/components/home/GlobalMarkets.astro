@@ -21,20 +21,21 @@ const logisticsCapabilities = [
   {
     icon: ShieldCheck,
     title: 'Regional Compliance',
-    desc: 'Aligned with UAE MOIAT, Saudi SFDA, and GCC Unified Quarantine standards.'
+    desc: 'Aligned with UAE, US, UK, EU, and ASEAN import & quarantine standards.'
   }
 ];
 
 const targetCorridors = [
   { country: 'UAE', ports: 'Jebel Ali, Khalifa' },
-  { country: 'Saudi Arabia', ports: 'Dammam, Jeddah' },
-  { country: 'Oman', ports: 'Sohar, Salalah' },
-  { country: 'Qatar', ports: 'Hamad Port' },
-  { country: 'Bahrain', ports: 'Khalifa Bin Salman' },
-  { country: 'Kuwait', ports: 'Shuwaikh, Shuaiba' },
-  { country: 'Australia', ports: 'Melbourne, Fremantle' },
-  { country: 'United States', ports: 'Houston, NY/NJ' },
-  { country: 'United Kingdom', ports: 'Felixstowe, London' }
+  { country: 'US', ports: 'Houston, NY/NJ' },
+  { country: 'UK', ports: 'Felixstowe, London' },
+  { country: 'China', ports: 'Shanghai, Qingdao' },
+  { country: 'Vietnam', ports: 'Ho Chi Minh, Hai Phong' },
+  { country: 'Netherlands', ports: 'Rotterdam' },
+  { country: 'Indonesia', ports: 'Jakarta, Surabaya' },
+  { country: 'Thailand', ports: 'Laem Chabang, Bangkok' },
+  { country: 'Malaysia', ports: 'Port Klang, PTP' },
+  { country: 'Philippines', ports: 'Manila, Cebu' }
 ];
 ---
 
@@ -50,7 +51,7 @@ const targetCorridors = [
         Shipping from Gujarat to Global Seaports
       </h2>
       <p class="text-base text-slate-600 leading-relaxed max-w-2xl">
-        Connecting Gujarat processing facilities to key seaports across the Arabian Gulf, Australia, the United States, and the United Kingdom.
+        Connecting Gujarat processing facilities to key seaports across the UAE, US, UK, Netherlands, China, and Southeast Asia.
       </p>
     </div>
 
@@ -111,7 +112,7 @@ const targetCorridors = [
             <span class="text-[11px] font-bold text-slate-600 uppercase tracking-wider block mb-2 font-heading">
               Primary Trade Corridors
             </span>
-            <div class="grid grid-cols-3 gap-2">
+            <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-2 gap-2">
               {targetCorridors.map((c) => (
                 <div class="text-[11px] bg-white p-2 rounded-lg border border-slate-200/80 shadow-2xs">
                   <span class="font-semibold text-navy-900 block truncate">{c.country}</span>

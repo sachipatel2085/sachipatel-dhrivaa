@@ -59,18 +59,34 @@ const pageDescription = 'Get in touch with DHRIVAA’s agricultural commodity so
                 <div class="icon-box-interactive w-10 h-10 rounded-xl bg-navy-900 text-teal flex items-center justify-center flex-shrink-0 shadow-sm">
                   <MapPin className="w-5 h-5" />
                 </div>
-                <div class="space-y-1">
-                  <span class="text-xs font-bold uppercase tracking-wider text-slate-400 block">Office Address</span>
-                  <p class="font-semibold text-navy-900 text-sm leading-relaxed mt-0.5">{companyData.address}</p>
-                  <a
-                    href={companyData.mapUrl}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    class="inline-flex items-center gap-1 text-xs font-medium text-teal hover:text-gold-dark transition-colors"
-                  >
-                    <span>Open Location in Google Maps</span>
-                    <ArrowUpRight className="w-3.5 h-3.5" />
-                  </a>
+                <div class="space-y-3">
+                  <div class="space-y-1">
+                    <span class="text-xs font-bold uppercase tracking-wider text-slate-400 block">Office Address 1</span>
+                    <p class="font-semibold text-navy-900 text-sm leading-relaxed mt-0.5">{companyData.address}</p>
+                    <a
+                      href={companyData.mapUrl}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      class="inline-flex items-center gap-1 text-xs font-medium text-teal hover:text-gold-dark transition-colors"
+                    >
+                      <span>Open Location in Google Maps</span>
+                      <ArrowUpRight className="w-3.5 h-3.5" />
+                    </a>
+                  </div>
+
+                  <div class="space-y-1 pt-3 border-t border-slate-100">
+                    <span class="text-xs font-bold uppercase tracking-wider text-slate-400 block">Office Address 2</span>
+                    <p class="font-semibold text-navy-900 text-sm leading-relaxed mt-0.5">{companyData.secondaryAddress}</p>
+                    <a
+                      href={companyData.secondaryMapUrl}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      class="inline-flex items-center gap-1 text-xs font-medium text-teal hover:text-gold-dark transition-colors"
+                    >
+                      <span>Open Location in Google Maps</span>
+                      <ArrowUpRight className="w-3.5 h-3.5" />
+                    </a>
+                  </div>
                 </div>
               </div>
 
@@ -160,7 +176,7 @@ const pageDescription = 'Get in touch with DHRIVAA’s agricultural commodity so
               Serving commodity buyers, feed millers, and industrial processors across:
             </p>
             <div class="flex flex-wrap gap-2 text-xs">
-              {['UAE', 'Saudi Arabia', 'Oman', 'Qatar', 'Bahrain', 'Kuwait', 'Australia', 'United States', 'United Kingdom'].map((m) => (
+              {['UAE', 'US', 'UK', 'China', 'Vietnam', 'Netherlands', 'Indonesia', 'Thailand', 'Malaysia', 'Philippines'].map((m) => (
                 <span class="px-3 py-1 rounded-full bg-navy-850 border border-slate-700 text-slate-200 font-medium">
                   {m}
                 </span>

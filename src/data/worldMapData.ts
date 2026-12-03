@@ -9,7 +9,7 @@ export interface PortCoord {
 export interface TradeDestination {
   id: string;
   country: string;
-  code: 'AE' | 'SA' | 'OM' | 'QA' | 'BH' | 'KW' | 'AU' | 'US' | 'GB' | string;
+  code: 'AE' | 'US' | 'GB' | 'CN' | 'VN' | 'NL' | 'ID' | 'TH' | 'MY' | 'PH' | string;
   portName: string;
   portCoords: PortCoord;
   transitDays: string;
@@ -53,123 +53,133 @@ export const GLOBAL_SHIPPING_LANES = [
 export const TARGET_DESTINATIONS: TradeDestination[] = [
   {
     id: 'uae',
-    country: 'United Arab Emirates',
+    country: 'UAE',
     code: 'AE',
-    portName: 'Jebel Ali Port (Dubai) & Khalifa Port (Abu Dhabi)',
+    portName: 'Jebel Ali Port (Dubai) & Khalifa Port',
     portCoords: { x: 626.7, y: 196.6 },
     transitDays: '3 – 5 Days',
     nauticalMiles: '~1,050 NM',
     commodities: 'Rapeseed Meal, Castorseed Meal, Castor Oil',
-    focusCommodity: 'Livestock nutrition, poultry formulations & technical castor oils',
+    focusCommodity: 'Livestock nutrition, poultry feed & industrial castor oils',
     color: '#C8A45D',
-    routePath: 'M 665.9 203.9 C 655 206, 642 203, 637 199 C 633 196, 632 192, 630.5 193 C 628 194, 627 195, 626.7 196.6'
-  },
-  {
-    id: 'saudi',
-    country: 'Saudi Arabia',
-    code: 'SA',
-    portName: 'King Abdulaziz Port (Dammam)',
-    portCoords: { x: 613.7, y: 191.9 },
-    transitDays: '5 – 7 Days',
-    nauticalMiles: '~1,380 NM',
-    commodities: 'High-Protein Rapeseed Meal, Castor Pomace',
-    focusCommodity: 'Large-scale commercial cattle feed & desert agricultural enrichment',
-    color: '#398D89',
-    routePath: 'M 665.9 203.9 C 655 206, 642 203, 637 199 C 633 196, 631 192, 629 193 C 623 193, 618 191.5, 613.7 191.9',
-    altPortName: 'Jeddah Islamic Port (Red Sea)',
-    altPortCoords: { x: 584.5, y: 208.4 },
-    altRoutePath: 'M 665.9 203.9 C 640 218, 620 230, 613 235 C 602 238, 595 236, 590 225 C 587 218, 585 212, 584.5 208.4'
-  },
-  {
-    id: 'oman',
-    country: 'Oman',
-    code: 'OM',
-    portName: 'Sohar Port & Port of Salalah',
-    portCoords: { x: 631.4, y: 198.8 },
-    transitDays: '2 – 4 Days',
-    nauticalMiles: '~780 NM',
-    commodities: 'De-Oiled Castorseed Meal, Rapeseed Extraction',
-    focusCommodity: 'Soil amendment, organic nitrogen replenishment & ruminant rations',
-    color: '#38BDF8',
-    routePath: 'M 665.9 203.9 C 655 206, 645 205, 638 201 C 634 199, 632 198.5, 631.4 198.8'
-  },
-  {
-    id: 'qatar',
-    country: 'Qatar',
-    code: 'QA',
-    portName: 'Hamad Port (Doha)',
-    portCoords: { x: 617.6, y: 196.6 },
-    transitDays: '4 – 6 Days',
-    nauticalMiles: '~1,210 NM',
-    commodities: 'Rapeseed Meal, Organic Fertilizer Meal',
-    focusCommodity: 'Specialized dairy and poultry operations, green farming substrates',
-    color: '#A855F7',
-    routePath: 'M 665.9 203.9 C 655 206, 642 203, 637 199 C 633 196, 631 192, 629 193 C 624 194.5, 620 195.5, 617.6 196.6'
-  },
-  {
-    id: 'bahrain',
-    country: 'Bahrain',
-    code: 'BH',
-    portName: 'Khalifa Bin Salman Port',
-    portCoords: { x: 614.9, y: 192.6 },
-    transitDays: '5 – 7 Days',
-    nauticalMiles: '~1,320 NM',
-    commodities: 'Castor Oil, Rapeseed Feed Fractions',
-    focusCommodity: 'Industrial lubricants manufacturing, commercial feed compounding',
-    color: '#F59E0B',
-    routePath: 'M 665.9 203.9 C 655 206, 642 203, 637 199 C 633 196, 631 192, 629 193 C 622 193.5, 618 192, 614.9 192.6'
-  },
-  {
-    id: 'kuwait',
-    country: 'Kuwait',
-    code: 'KW',
-    portName: 'Shuwaikh Port & Shuaiba Port',
-    portCoords: { x: 607.8, y: 182.2 },
-    transitDays: '6 – 8 Days',
-    nauticalMiles: '~1,540 NM',
-    commodities: 'Rapeseed Meal, Castor Pomace Organic Meal',
-    focusCommodity: 'Intensive dairy feeding, forage balancing & soil treatment',
-    color: '#10B981',
-    routePath: 'M 665.9 203.9 C 655 206, 642 203, 637 199 C 633 196, 631 192, 629 193 C 623 191, 616 186, 607.8 182.2'
-  },
-  {
-    id: 'australia',
-    country: 'Australia',
-    code: 'AU',
-    portName: 'Port of Melbourne & Fremantle',
-    portCoords: { x: 720, y: 250 },
-    transitDays: '14 – 18 Days',
-    nauticalMiles: '~4,200 NM',
-    commodities: 'Rapeseed Meal, Castor Oil',
-    focusCommodity: 'Livestock protein feed & industrial castor formulations',
-    color: '#EAB308',
-    routePath: 'M 665.9 203.9 C 685 220, 705 235, 720 250'
+    routePath: 'M 665.9 203.9 C 652 206, 638 202, 626.7 196.6'
   },
   {
     id: 'us',
-    country: 'United States',
+    country: 'US',
     code: 'US',
     portName: 'Port of Houston & New York / New Jersey',
-    portCoords: { x: 555, y: 160 },
+    portCoords: { x: 278.0, y: 146.0 },
     transitDays: '24 – 28 Days',
     nauticalMiles: '~8,400 NM',
     commodities: 'Castor Oil (FSG, Pale Pressed) & Derivatives',
     focusCommodity: 'Bio-lubricants, polyurethanes & specialty polymers',
     color: '#3B82F6',
-    routePath: 'M 665.9 203.9 C 635 220, 595 240, 575 225 C 565 210, 560 180, 555 160'
+    routePath: 'M 665.9 203.9 C 600 220, 560 190, 510 175 C 430 165, 345 155, 278.0 146.0'
   },
   {
     id: 'uk',
-    country: 'United Kingdom',
+    country: 'UK',
     code: 'GB',
     portName: 'Port of Felixstowe & Port of London',
-    portCoords: { x: 560, y: 168 },
+    portCoords: { x: 483.5, y: 113.5 },
     transitDays: '18 – 22 Days',
     nauticalMiles: '~6,200 NM',
-    commodities: 'Rapeseed Meal, Castor Oil & Organic Fertilizer Meal',
-    focusCommodity: 'Animal nutrition, oleochemical synthesis & organic agriculture',
+    commodities: 'Rapeseed Meal, Castor Oil & Organic Meal',
+    focusCommodity: 'Animal nutrition, oleochemical synthesis & organic farming',
     color: '#EC4899',
-    routePath: 'M 665.9 203.9 C 635 215, 600 230, 580 220 C 570 205, 565 185, 560 168'
+    routePath: 'M 665.9 203.9 C 625 225, 585 215, 566 176 C 535 160, 505 135, 483.5 113.5'
+  },
+  {
+    id: 'netherlands',
+    country: 'Netherlands',
+    code: 'NL',
+    portName: 'Port of Rotterdam',
+    portCoords: { x: 492.0, y: 112.5 },
+    transitDays: '18 – 22 Days',
+    nauticalMiles: '~6,150 NM',
+    commodities: 'Castor Oil (FSG), Rapeseed Meal',
+    focusCommodity: 'European chemical distribution & sustainable feed supply',
+    color: '#F97316',
+    routePath: 'M 665.9 203.9 C 625 225, 585 215, 566 176 C 540 155, 515 132, 492.0 112.5'
+  },
+  {
+    id: 'china',
+    country: 'China',
+    code: 'CN',
+    portName: 'Port of Shanghai & Qingdao',
+    portCoords: { x: 804.0, y: 178.0 },
+    transitDays: '14 – 18 Days',
+    nauticalMiles: '~4,600 NM',
+    commodities: 'Castor Oil, Castorseed Meal, Rapeseed Meal',
+    focusCommodity: 'Oleochemical manufacturing, polymers & commercial feed',
+    color: '#EF4444',
+    routePath: 'M 665.9 203.9 C 695 245, 735 265, 760 250 C 785 225, 800 198, 804.0 178.0'
+  },
+  {
+    id: 'vietnam',
+    country: 'Vietnam',
+    code: 'VN',
+    portName: 'Ho Chi Minh (Cat Lai) & Hai Phong',
+    portCoords: { x: 764.8, y: 234.0 },
+    transitDays: '10 – 14 Days',
+    nauticalMiles: '~3,100 NM',
+    commodities: 'Rapeseed Meal, Castorseed Meal, Castor Oil',
+    focusCommodity: 'Aquafeed, livestock rations & industrial coatings',
+    color: '#10B981',
+    routePath: 'M 665.9 203.9 C 690 245, 730 265, 755 252 C 762 246, 764 240, 764.8 234.0'
+  },
+  {
+    id: 'indonesia',
+    country: 'Indonesia',
+    code: 'ID',
+    portName: 'Tanjung Priok (Jakarta) & Surabaya',
+    portCoords: { x: 765.1, y: 278.0 },
+    transitDays: '10 – 14 Days',
+    nauticalMiles: '~3,050 NM',
+    commodities: 'Rapeseed Meal, Castor Oil',
+    focusCommodity: 'Poultry & aquafeed production, industrial lubricants',
+    color: '#06B6D4',
+    routePath: 'M 665.9 203.9 C 695 250, 730 272, 765.1 278.0'
+  },
+  {
+    id: 'thailand',
+    country: 'Thailand',
+    code: 'TH',
+    portName: 'Laem Chabang & Bangkok Port',
+    portCoords: { x: 749.1, y: 228.0 },
+    transitDays: '9 – 12 Days',
+    nauticalMiles: '~2,650 NM',
+    commodities: 'Rapeseed Meal, Castor Oil, Castorseed Meal',
+    focusCommodity: 'Commercial feed mills, bio-resins & horticulture',
+    color: '#8B5CF6',
+    routePath: 'M 665.9 203.9 C 690 242, 725 255, 749.1 228.0'
+  },
+  {
+    id: 'malaysia',
+    country: 'Malaysia',
+    code: 'MY',
+    portName: 'Port Klang & Tanjung Pelepas',
+    portCoords: { x: 750.4, y: 254.0 },
+    transitDays: '7 – 10 Days',
+    nauticalMiles: '~2,200 NM',
+    commodities: 'Rapeseed Meal, Castorseed Meal, Castor Oil',
+    focusCommodity: 'Palm & orchard soil enrichment, livestock feed & oleochemicals',
+    color: '#F59E0B',
+    routePath: 'M 665.9 203.9 C 690 238, 722 252, 750.4 254.0'
+  },
+  {
+    id: 'philippines',
+    country: 'Philippines',
+    code: 'PH',
+    portName: 'Port of Manila & Cebu',
+    portCoords: { x: 802.7, y: 224.0 },
+    transitDays: '13 – 17 Days',
+    nauticalMiles: '~3,750 NM',
+    commodities: 'Rapeseed Meal, Castor Oil',
+    focusCommodity: 'Poultry & swine feed formulations, industrial coatings',
+    color: '#14B8A6',
+    routePath: 'M 665.9 203.9 C 700 248, 750 260, 802.7 224.0'
   }
 ];
 

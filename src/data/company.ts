@@ -10,6 +10,8 @@ export interface CompanyInfo {
   location: string;
   address: string;
   mapUrl: string;
+  secondaryAddress: string;
+  secondaryMapUrl: string;
   region: string;
   targetMarkets: string[];
   email: string;
@@ -28,18 +30,20 @@ export const companyData: CompanyInfo = {
   location: 'Gujarat, India',
   address: '8, Patel Fali, Fojivada, Sabarkantha, Gujarat, 383305',
   mapUrl: 'https://share.google/8pHDKtmW56Xg3FizK',
+  secondaryAddress: 'GANESH GLORY, 409, Jagatpur, Ahmedabad, Gujarat 382470',
+  secondaryMapUrl: 'https://share.google/8pHDKtmW56Xg3FizK',
   region: 'Western India Agro Corridor',
   targetMarkets: [
     'United Arab Emirates (UAE)',
-    'Saudi Arabia',
-    'Oman',
-    'Qatar',
-    'Bahrain',
-    'Kuwait',
-    'Australia',
-    'United States',
-    'United Kingdom',
-    'Other International Markets'
+    'United States (US)',
+    'United Kingdom (UK)',
+    'China',
+    'Vietnam',
+    'Netherlands',
+    'Indonesia',
+    'Thailand',
+    'Malaysia',
+    'Philippines'
   ],
   email: 'info@dhrivaa.com',
   phone: '+919265154502',
